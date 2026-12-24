@@ -37,6 +37,29 @@
 
 .banner__image {
   width: 100%;
+  height: auto;
+}
+
+@media screen and (max-width: 768px) {
+  .banner {
+    padding: 40px 5%;
+    gap: 32px;
+  }
+
+  .banner__container-titulo {
+    font-size: 40px;
+    line-height: 1.2;
+  }
+
+  .banner__container-botao {
+    font-size: 18px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .banner__container-titulo {
+    font-size: 32px;
+  }
 }
 
 @media screen and (max-width: 1280px) {

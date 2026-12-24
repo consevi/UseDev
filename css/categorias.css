@@ -1,0 +1,86 @@
+.categorias__list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: auto auto;
+  grid-template-areas:
+    "roupas roupas decoracao"
+    "caneca acessorios acessorios";
+  gap: 24px;
+}
+
+.categorias__list_item-roupa {
+  grid-area: roupas;
+}
+
+.categorias__list_item-decoracao {
+  grid-area: decoracao;
+}
+
+.categorias__list_item-caneca {
+  grid-area: caneca;
+}
+
+.categorias__list_item-acessorios {
+  grid-area: acessorios;
+}
+
+.categorias__list_item_container img {
+  height: 331px;
+  width: 100%;
+  object-fit: contain;
+}
+
+.categorias__list_item_container {
+  background-color: var(--cor-links);
+  text-align: center;
+}
+
+.categorias__list_item {
+  box-shadow: 0px 4px 24px 0px #7b7b7b26;
+}
+
+.categorias {
+  padding: 80px 12.5%;
+}
+
+.categorias__list {
+  list-style: none;
+}
+
+.categorias__titulo {
+  font-size: 32px;
+  line-height: 39px;
+  text-align: center;
+  font-family: var(--fonte-titulo);
+  color: var(--cor-texto-principal);
+  margin-bottom: 40px;
+}
+
+.categorias__texto {
+  font: 25px;
+  line-height: 30px;
+  text-align: center;
+  font-family: var(--fonte-texto);
+  color: var(--cor-texto-secundario);
+  margin-bottom: 40px;
+}
+
+.categorias__list_item_titulo {
+  font: 31px;
+  line-height: 37.2px;
+  font-weight: 700px;
+  font-family: var(--fonte-texto);
+  color: var(--cor-texto-principal);
+  padding: 16px 0;
+  text-align: center;
+}
+
+@media screen and (max-width: 768px) {
+  .categorias__list {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-areas:
+      "roupas roupas"
+      "decoracao decoracao"
+      "caneca acessorios";
+  }
+}
