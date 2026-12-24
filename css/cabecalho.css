@@ -55,30 +55,30 @@
 
 @media screen and (max-width: 768px) {
   .cabecalho__nav_list {
+    grid-template-columns: 1fr auto auto auto auto;
     grid-template-areas:
       "logo sobre login perfil carrinho"
       "input input input input input";
-    grid-template-columns: 1fr 2fr 0.5fr 0.5fr 0.5fr;
+    gap: 20px;
   }
 
   .cabecalho__logo {
     grid-area: logo;
-    justify-self: center;
   }
 
   .cabecalho__nav_list_item-sobre {
     grid-area: sobre;
   }
 
-  .cabecalho__nav_list_item-login {
+  .cabecalho__nav_list_link-login {
     grid-area: login;
   }
 
-  .cabecalho__nav_list_item-perfil {
+  .cabecalho__nav_list_link-perfil {
     grid-area: perfil;
   }
 
-  .cabecalho__nav_list_item-carrinho {
+  .cabecalho__nav_list_link-carrinho {
     grid-area: carrinho;
   }
 
