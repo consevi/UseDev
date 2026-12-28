@@ -20,7 +20,7 @@ A geek-themed e-commerce website interface, developed to practice and improve fr
 
 ## 🚀 Live Demo
 
-[🔗 View Project](YOUR_PROJECT_LINK)
+[🔗 View Project](https://consevi.github.io/UseDev/)
 
 ## 📚 Purpose
 
